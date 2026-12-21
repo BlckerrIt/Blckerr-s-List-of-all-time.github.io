@@ -14,10 +14,12 @@ l_title{
   color:black
 }
 l_credits{
-  color:grey
+  background-color:EDFFF4;
+  border-radius:20px;
 }
 main_head{
   background-color:EDFFF4;
   border: 1px solid black;
   font-size: large;
+  border-radius:20px;
 }
