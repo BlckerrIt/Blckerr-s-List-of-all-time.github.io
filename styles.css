@@ -28,7 +28,7 @@ i{
   width:50px;
   height:50px;
 }
-stats_div{
+.container{
   display: flex;
   margin: 25px;
 }
