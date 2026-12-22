@@ -19,3 +19,9 @@ i{
   display: flex;
   margin: 25px;
 }
+.playerStat{
+  height: 30px;
+}
+.statsList{
+  width: 25%;
+}
