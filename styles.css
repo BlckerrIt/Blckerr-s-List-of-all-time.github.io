@@ -16,12 +16,12 @@ i{
   height:50px;
 }
 .container{
-  display: flex;
-  margin: 25px;
+  padding: 60px 20px;
 }
 .playerStat{
   height: 30px;
 }
 .statsList{
-  width: 25%;
+  padding: 15px;
+  display: inline-block;
 }
